@@ -1,0 +1,21 @@
+{
+  "name": "mahisha-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Mahisha K — futuristic full-stack portfolio (React + Three.js + GSAP frontend, Node/Express + Gmail backend)",
+  "scripts": {
+    "setup": "npm install && npm install --prefix server && npm install --prefix client",
+    "dev": "concurrently -n api,web -c magenta,cyan \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "build": "npm run build --prefix client",
+    "start": "npm start --prefix server",
+    "test": "npm test --prefix server",
+    "render-build": "npm install --prefix server && npm install --prefix client --include=dev && npm run build --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "10.1.0"
+  },
+  "engines": {
+    "node": ">=20.12"
+  }
+}
