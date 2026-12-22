@@ -16,7 +16,7 @@ export const profile = {
     "B.Tech Information Technology student building Generative AI tools and full-stack web apps — from responsive front ends to Gemini-powered pipelines tested end to end.",
   about: [
     "I'm Mahisha K, a B.Tech Information Technology student at St. Joseph's College of Engineering, Chennai, with a CGPA of 9.20. I love learning by building — turning ideas into products people can actually use.",
-    "I work across Python, Java, C++, data structures and full-stack web development with HTML5, CSS3, JavaScript, MySQL and MongoDB. My flagship project, Resumeora, is a deployed Generative AI career platform built on the Google Gemini API and backed by 319 automated tests.",
+    "I work across Python, Java, C++, data structures and full-stack web development with HTML5, CSS3, JavaScript, MySQL and MongoDB. My flagship project, Resumeora, is a deployed Generative AI career platform built on the Google Gemini API and backed by 412 automated tests.",
     "I've completed internships in Generative AI and cloud computing, and I hold certifications from AWS Academy, Cisco, Infosys Springboard and NPTEL. I also value communication, teamwork and the creativity that comes from working with people."
   ],
   links: {
@@ -28,7 +28,7 @@ export const profile = {
     { value: 9.2, decimals: 2, suffix: "", label: "CGPA" },
     { value: 1000, suffix: "+", label: "SkillRack problems solved" },
     { value: 150, suffix: "+", label: "LeetCode problems solved" },
-    { value: 319, suffix: "", label: "Automated tests in Resumeora" }
+    { value: 412, suffix: "", label: "Automated tests in Resumeora" }
   ],
   skills: [
     { group: "Programming Languages", items: ["Python", "Java", "C", "C++"] },
@@ -75,11 +75,11 @@ export const profile = {
       points: [
         "Built and deployed a full-stack Generative AI career platform on Streamlit Cloud with 15+ modules, including a resume builder, AI cover letter generator, ATS scoring, job match and interview coach.",
         "Integrated the Google Gemini API through prompt-engineered pipelines with a custom fact-checker to prevent hallucinated content, plus 4 ATS-friendly templates with one-click PDF and Word export.",
-        "Architected a modular, secure codebase (29 services, 16 views, .env key protection) validated by 319 automated pytest tests and 85/85 end-to-end browser checks across desktop and mobile."
+        "Architected a modular, secure codebase (29 services, 16 views, .env key protection) validated by 412 automated pytest tests and 85/85 end-to-end browser checks across desktop and mobile."
       ],
       metrics: [
         { value: "15+", label: "modules" },
-        { value: "319", label: "pytest tests" },
+        { value: "412", label: "pytest tests" },
         { value: "85/85", label: "E2E checks" }
       ]
     },
