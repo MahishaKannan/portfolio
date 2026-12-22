@@ -1,6 +1,9 @@
 # ✦ Mahisha K — Futuristic Full-Stack Portfolio
 
 A cosmic, editorial portfolio with a real backend.
+🌐 **Live Website:** https://mahisha-portfolio.onrender.com
+
+💻 **GitHub Repository:** https://github.com/MahishaKannan/portfolio
 
 | Layer | Tech |
 |---|---|
