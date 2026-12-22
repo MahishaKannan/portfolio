@@ -17,7 +17,7 @@ export const profile = {
   about: [
     "I'm Mahisha K, a B.Tech Information Technology student at St. Joseph's College of Engineering, Chennai, with a CGPA of 9.20. I love learning by building — turning ideas into products people can actually use.",
     "I work across Python, Java, C++, data structures and full-stack web development with HTML5, CSS3, JavaScript, MySQL and MongoDB. My flagship project, Resumeora, is a deployed Generative AI career platform built on the Google Gemini API and backed by 319 automated tests.",
-    "I've completed internships in web development and cloud computing, and I hold certifications from AWS Academy, Cisco, Infosys Springboard and NPTEL. I also value communication, teamwork and the creativity that comes from working with people."
+    "I've completed internships in Generative AI and cloud computing, and I hold certifications from AWS Academy, Cisco, Infosys Springboard and NPTEL. I also value communication, teamwork and the creativity that comes from working with people."
   ],
   links: {
     github: "https://github.com/MahishaKannan",
@@ -41,14 +41,14 @@ export const profile = {
   ],
   experience: [
     {
-      role: "Web Development Intern",
-      company: "SkillCraft Technology",
-      mode: "Remote",
-      date: "Dec 2025",
+      role: "Generative AI Intern",
+      company: "Wyntrix Innovations OPC Private Limited",
+      mode: "Internship",
+      date: "Dec 10 – 25, 2026",
       points: [
-        "Developed responsive web pages using HTML5, CSS3 and JavaScript with consistent layouts across desktop, tablet and mobile.",
-        "Built reusable UI components such as navigation bars, forms and cards to reduce duplicated front-end code.",
-        "Optimised images, stylesheets and scripts to improve page performance and cross-device compatibility."
+        "Developed Resumeora, an AI-powered resume and cover letter generation platform using Python, Streamlit, and Google Gemini API.",
+        "Implemented AI-powered resume optimization, ATS analysis, job matching, cover letter generation, and interview preparation features.",
+        "Built modular application components with secure API key management, input validation, and automated testing."
       ]
     },
     {
@@ -84,15 +84,15 @@ export const profile = {
       ]
     },
     {
-      name: "ABHAYA",
-      subtitle: "Women Safety Web Application",
+      name: "Sahayogini",
+      subtitle: "Women's Safety Platform",
       art: "safety",
-      stack: ["HTML", "CSS", "JavaScript", "WhatsApp & Email alerts"],
-      github: "https://github.com/MahishaKannan/abhaya-safety-app",
+      stack: ["Women's Safety", "Emergency Response", "Community Safety Mapping"],
+      github: "https://github.com/MahishaKannan/sahayogini",
       points: [
-        "One-tap SOS alerts that instantly notify emergency contacts through WhatsApp and email.",
-        "Discreet safety features: fake mode, secret code activation, fake calls and silent selfie capture.",
-        "Scheduled safety check-ins designed for privacy, accessibility and ease of use under stress."
+        "Conceptualized a free and anonymous women's safety platform designed to support college students.",
+        "Focused on emergency response, community-powered safety mapping, health resources, and secure evidence storage.",
+        "Developed the project concept as part of SMART FEMINA 2.0, addressing women's safety and accessibility."
       ]
     },
     {
