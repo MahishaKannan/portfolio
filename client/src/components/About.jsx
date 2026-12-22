@@ -25,7 +25,7 @@ export default function About({ profile }) {
         <div className="about-orbit" />
         <div className="about-photo-card">
           {photo ? (
-            <img src="/images/mahisha-photo.jpg" alt="Portrait of Mahisha K" onError={() => setPhoto(false)} />
+            <img src="/images/mahisha-photo-2.jpg" alt="Portrait of Mahisha K" onError={() => setPhoto(false)} />
           ) : (
             <div className="photo-placeholder"><span>MK</span><small>Mahisha K</small></div>
           )}
