@@ -35,9 +35,9 @@ Open **http://localhost:5173**.
 3. Copy `server/.env.example` to `server/.env` and paste the 16-character password:
 
 ```env
-GMAIL_USER=mahishakannan2007@gmail.com
-GMAIL_APP_PASSWORD=abcdabcdabcdabcd
-CONTACT_TO=mahishakannan2007@gmail.com
+GMAIL_USER=your-email@gmail.com
+GMAIL_APP_PASSWORD=your-16-character-app-password
+CONTACT_TO=your-email@gmail.com
 SEND_AUTO_REPLY=true
 ```
 
