@@ -49,7 +49,8 @@ export const profile = {
         "Developed Resumeora, an AI-powered resume and cover letter generation platform using Python, Streamlit, and Google Gemini API.",
         "Implemented AI-powered resume optimization, ATS analysis, job matching, cover letter generation, and interview preparation features.",
         "Built modular application components with secure API key management, input validation, and automated testing."
-      ]
+      ],
+      link:"https://drive.google.com/file/d/1QhI51C1nbCLwbUbgk1z7iXLMJVbL0e2V/view?usp=drive_link"
     },
     {
       role: "Cloud Computing Intern",
