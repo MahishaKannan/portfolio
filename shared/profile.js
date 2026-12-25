@@ -50,7 +50,7 @@ export const profile = {
         "Implemented AI-powered resume optimization, ATS analysis, job matching, cover letter generation, and interview preparation features.",
         "Built modular application components with secure API key management, input validation, and automated testing."
       ],
-      link:"https://drive.google.com/file/d/1QhI51C1nbCLwbUbgk1z7iXLMJVbL0e2V/view?usp=drive_link"
+      link:"https://drive.google.com/file/d/1SHpuL_pNzu3LCn0_dbgGTEo9Ptn9EO4t/view?usp=drive_link"
     },
     {
       role: "Cloud Computing Intern",
